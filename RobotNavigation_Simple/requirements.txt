@@ -1,4 +1,0 @@
-#Need these installed for the project to run
-#also have the latest verson of pip installed
-numpy==2.3.5
-matplotlib==3.10.8
