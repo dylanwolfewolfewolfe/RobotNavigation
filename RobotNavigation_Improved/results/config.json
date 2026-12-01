@@ -1,0 +1,60 @@
+{
+  "seeds": [
+    20,
+    21,
+    22,
+    23,
+    24
+  ],
+  "training_steps": 50000,
+  "evaluation_episodes": 200,
+  "training_slip": 0.1,
+  "evaluation_slips": [
+    0,
+    0.2
+  ],
+  "alpha": 0.05,
+  "gamma": 0.9,
+  "epsilon": "linear 1.0 to 0.15",
+  "training_starts": [
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      7
+    ],
+    [
+      5,
+      0
+    ],
+    [
+      7,
+      3
+    ]
+  ],
+  "held_out_starts": [
+    [
+      2,
+      3
+    ],
+    [
+      3,
+      6
+    ],
+    [
+      5,
+      5
+    ],
+    [
+      7,
+      0
+    ]
+  ],
+  "penalties": {
+    "sparse": 0,
+    "shaped": -0.01
+  },
+  "max_episode_steps": 100
+}
