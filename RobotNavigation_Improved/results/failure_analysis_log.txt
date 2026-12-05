@@ -1,0 +1,73 @@
+Seed 22 - Shaped Policy
+Deterministic movement
+Total timeouts: 150
+
+Timeouts by starting position:
+('0', '0') 25
+('2', '3') 25
+('5', '0') 25
+('5', '5') 25
+('7', '0') 25
+('7', '3') 25
+
+Representative failure trajectories:
+
+Starting position: ('5', '0')
+Episode: 1
+Most visited cell: (7, 5)
+Number of visits: 94
+Unique cells visited: 8
+Blocked moves: 93
+Q-values: [0.546292505492366, 0.6374602540918376, 0.647307012428047, 0.5842592152074604]
+Preferred actions: ['Down']
+First 15 positions: [(5, 0), (6, 0), (7, 0), (7, 1), (7, 2), (7, 3), (7, 4), (7, 5), (7, 5), (7, 5), (7, 5), (7, 5), (7, 5), (7, 5), (7, 5)]
+
+Starting position: ('7', '3')
+Episode: 2
+Most visited cell: (7, 5)
+Number of visits: 99
+Unique cells visited: 3
+Blocked moves: 98
+Q-values: [0.546292505492366, 0.6374602540918376, 0.647307012428047, 0.5842592152074604]
+Preferred actions: ['Down']
+First 15 positions: [(7, 3), (7, 4), (7, 5), (7, 5), (7, 5), (7, 5), (7, 5), (7, 5), (7, 5), (7, 5), (7, 5), (7, 5), (7, 5), (7, 5), (7, 5)]
+
+Starting position: ('7', '0')
+Episode: 3
+Most visited cell: (7, 5)
+Number of visits: 96
+Unique cells visited: 6
+Blocked moves: 95
+Q-values: [0.546292505492366, 0.6374602540918376, 0.647307012428047, 0.5842592152074604]
+Preferred actions: ['Down']
+First 15 positions: [(7, 0), (7, 1), (7, 2), (7, 3), (7, 4), (7, 5), (7, 5), (7, 5), (7, 5), (7, 5), (7, 5), (7, 5), (7, 5), (7, 5), (7, 5)]
+
+Starting position: ('0', '0')
+Episode: 4
+Most visited cell: (7, 5)
+Number of visits: 89
+Unique cells visited: 13
+Blocked moves: 88
+Q-values: [0.546292505492366, 0.6374602540918376, 0.647307012428047, 0.5842592152074604]
+Preferred actions: ['Down']
+First 15 positions: [(0, 0), (1, 0), (2, 0), (3, 0), (4, 0), (5, 0), (6, 0), (7, 0), (7, 1), (7, 2), (7, 3), (7, 4), (7, 5), (7, 5), (7, 5)]
+
+Starting position: ('5', '5')
+Episode: 5
+Most visited cell: (7, 5)
+Number of visits: 99
+Unique cells visited: 3
+Blocked moves: 98
+Q-values: [0.546292505492366, 0.6374602540918376, 0.647307012428047, 0.5842592152074604]
+Preferred actions: ['Down']
+First 15 positions: [(5, 5), (6, 5), (7, 5), (7, 5), (7, 5), (7, 5), (7, 5), (7, 5), (7, 5), (7, 5), (7, 5), (7, 5), (7, 5), (7, 5), (7, 5)]
+
+Starting position: ('2', '3')
+Episode: 18
+Most visited cell: (2, 3)
+Number of visits: 51
+Unique cells visited: 2
+Blocked moves: 0
+Q-values: [-0.20321624959136353, -0.9245311123900465, -0.07961138518415105, -0.044095355740644125]
+Preferred actions: ['Left']
+First 15 positions: [(2, 3), (2, 2), (2, 3), (2, 2), (2, 3), (2, 2), (2, 3), (2, 2), (2, 3), (2, 2), (2, 3), (2, 2), (2, 3), (2, 2), (2, 3)]
